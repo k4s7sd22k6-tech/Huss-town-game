@@ -1,0 +1,6 @@
+{
+  "name": "HUSS HUSS HUSS: Locked In Town",
+  "description": "A 3D Roblox-style hustle game where everyone in town heads to Ama2kFest and the pregame while you stay home, dodge FOMO, upgrade your studio, and lock in.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

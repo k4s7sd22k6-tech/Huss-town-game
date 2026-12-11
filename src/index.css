@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Bricolage Grotesque', system-ui, -apple-system, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html,
+  body,
+  #root {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    width: 100dvw;
+    height: 100%;
+    height: 100dvh;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    overscroll-behavior: none;
+    touch-action: none;
+    font-family: var(--font-sans);
+    background-color: #0b1120;
+    color: #f1f5f9;
+  }
+
+  :fullscreen,
+  :-webkit-full-screen {
+    width: 100vw !important;
+    height: 100vh !important;
+    background-color: #0b1120;
+    overflow: hidden;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.safe-px {
+  padding-left: max(0.75rem, env(safe-area-inset-left));
+  padding-right: max(0.75rem, env(safe-area-inset-right));
+}
+
+.safe-header {
+  padding-left: max(0.75rem, env(safe-area-inset-left));
+  padding-right: max(0.75rem, env(safe-area-inset-right));
+  padding-top: max(0.5rem, env(safe-area-inset-top));
+}
+
+/* Compact phone/tablet landscape ergonomics */
+@media (max-height: 520px) {
+  .analog-base {
+    width: 6.25rem !important;
+    height: 6.25rem !important;
+  }
+
+  .landscape-controls-bottom-collapsed {
+    bottom: max(0.5rem, env(safe-area-inset-bottom)) !important;
+  }
+
+  .landscape-controls-bottom-open {
+    bottom: 7.75rem !important;
+  }
+
+  .landscape-header {
+    padding-top: max(0.3rem, env(safe-area-inset-top)) !important;
+    padding-bottom: 0.3rem !important;
+  }
+
+  .landscape-dock-body {
+    max-height: 36dvh;
+    overflow-y: auto;
+  }
+}
+
+@keyframes float-huss {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(0.88);
+  }
+  20% {
+    opacity: 1;
+    transform: translate(-50%, -18px) scale(1.08);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -74px) scale(0.95);
+  }
+}
+
+.animate-float-huss {
+  animation: float-huss 760ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-huss {
+    animation-duration: 200ms;
+  }
+}

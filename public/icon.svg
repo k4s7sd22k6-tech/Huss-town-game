@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0b1120"/>
+  <rect x="44" y="44" width="424" height="424" rx="72" fill="#131c31" stroke="#f59e0b" stroke-width="14"/>
+  <!-- Roblox stud corners -->
+  <circle cx="118" cy="118" r="24" fill="#1e293b" stroke="#f59e0b" stroke-width="6"/>
+  <circle cx="394" cy="118" r="24" fill="#1e293b" stroke="#f59e0b" stroke-width="6"/>
+  <circle cx="118" cy="394" r="24" fill="#1e293b" stroke="#f59e0b" stroke-width="6"/>
+  <circle cx="394" cy="394" r="24" fill="#1e293b" stroke="#f59e0b" stroke-width="6"/>
+  <!-- Bold HUSS Monogram -->
+  <text x="256" y="274" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="132" fill="#f59e0b">HUSS</text>
+  <text x="256" y="346" text-anchor="middle" font-family="monospace" font-weight="700" font-size="38" letter-spacing="6" fill="#f8fafc">SWISHA</text>
+</svg>
